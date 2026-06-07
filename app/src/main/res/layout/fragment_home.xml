@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0A0F1D"
+    android:padding="16dp">
+
+    <!-- Welcome Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome Back!"
+                android:textColor="#94A3B8"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Discover Courses"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@android:drawable/ic_menu_compass"
+            app:tint="#38BDF8" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="16dp" />
+
+    <!-- Search Input -->
+    <EditText
+        android:id="@+id/search_input"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Search courses..."
+        android:textColorHint="#94A3B8"
+        android:textColor="#FFFFFF"
+        android:background="#151C33"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:singleLine="true"
+        android:drawableLeft="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="16dp" />
+
+    <!-- Horizontal Category Selector -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/categories_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="4dp">
+            <!-- Programmatically added category views or static buttons -->
+            <Button
+                android:id="@+id/cat_all"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="All"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6366F1"
+                android:layout_marginRight="8dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton" />
+            <Button
+                android:id="@+id/cat_dev"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Development"
+                android:textColor="#94A3B8"
+                android:backgroundTint="#151C33"
+                android:layout_marginRight="8dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton" />
+            <Button
+                android:id="@+id/cat_arch"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Architecture"
+                android:textColor="#94A3B8"
+                android:backgroundTint="#151C33"
+                style="@style/Widget.MaterialComponents.Button.TextButton" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="16dp" />
+
+    <!-- Continue Learning Section -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/continue_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardBackgroundColor="#151C33"
+        app:cardElevation="4dp"
+        android:layout_marginBottom="16dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="In Progress"
+                    android:textColor="#38BDF8"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:background="#1A38BDF8"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp" />
+
+                <TextView
+                    android:id="@+id/continue_percent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="50% Done"
+                    android:textColor="#94A3B8"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="8dp" />
+
+            <TextView
+                android:id="@+id/continue_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Modern Android: Kotlin &amp; Jetpack Compose"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/continue_lesson"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Next up: 2. Object-Oriented Kotlin"
+                android:textColor="#94A3B8"
+                android:textSize="13sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <ProgressBar
+                android:id="@+id/continue_progress"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:progress="50"
+                android:progressTint="#38BDF8"
+                android:progressBackgroundTint="#26335E" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- RecyclerView course list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/courses_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="24dp" />
+
+</LinearLayout>
